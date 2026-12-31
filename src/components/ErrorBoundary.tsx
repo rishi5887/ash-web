@@ -38,7 +38,7 @@ export class ErrorBoundary extends Component<Props, State> {
               type="button"
               onClick={() => {
                 this.setState({ hasError: false, message: '' });
-                window.location.href = '/';
+                window.location.hash = '#/';
               }}
               className="px-4 py-2 text-sm font-medium bg-slate-900 text-white rounded-lg hover:bg-slate-800 transition-colors cursor-pointer"
             >

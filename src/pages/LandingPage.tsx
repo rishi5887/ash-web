@@ -1,10 +1,13 @@
 import { ArrowRight, CheckCircle2, MapPin, QrCode, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PublicHeader } from '../components/PublicHeader';
+import heroImg from '../assets/images/hero_vtu_campus_1798685176885.jpg';
+import walkwayImg from '../assets/images/campus_walkway_clean_1798685177708.jpg';
+import workshopImg from '../assets/images/campus_facilities_team_1798685176902.jpg';
 
-const HERO_IMG = '/src/assets/images/hero_vtu_campus_1798685176885.jpg';
-const WALKWAY_IMG = '/src/assets/images/campus_walkway_clean_1798685177708.jpg';
-const WORKSHOP_IMG = '/src/assets/images/campus_facilities_team_1798685176902.jpg';
+const HERO_IMG = heroImg;
+const WALKWAY_IMG = walkwayImg;
+const WORKSHOP_IMG = workshopImg;
 
 export function LandingPage() {
   return (

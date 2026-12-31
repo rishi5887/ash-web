@@ -8,7 +8,10 @@ import { useAuth } from '../context/AuthContext';
 
 export function QrCodesPage() {
   const { profile } = useAuth();
-  const origin = typeof window !== 'undefined' ? window.location.origin : '';
+  const baseUrl =
+    typeof window !== 'undefined'
+      ? `${window.location.origin}${window.location.pathname}`
+      : '';
 
   const content = (
     <div className="space-y-6">
@@ -29,7 +32,7 @@ export function QrCodesPage() {
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 print-grid">
         {CAMPUS_LOCATIONS.map((loc) => {
           const targetPath = `/student/report?location=${encodeURIComponent(loc.name)}`;
-          const fullUrl = `${origin}${targetPath}`;
+          const fullUrl = `${baseUrl}#${targetPath}`;
           return (
             <div
               key={loc.id}
